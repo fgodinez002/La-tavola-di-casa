@@ -1,65 +1,430 @@
+
 <!-- María Fernanda Godinez -->
-<!-- Programcaión y arquitectura web-->
+<!-- Programación y arquitectura web -->
 <!-- Entregable 4 y 5 -->
-<!-- ----------------------------------------------------------------- -->
-                   <!-- Entregable 4-->
-<!-- ----------------------------------------------------------------- -->
-                <!-- 4 de diciembre 2026-->
-<!-- ----------------------------------------------------------------- -->
- <!DOCTYPE html>
-<html>
+<!--=========================================-->
+<!-- Entregable 4 -->
+<!-- 4 de diciembre 2026 -->
+<!--=========================================-->
+
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-    <!-- META DATOS-->
-  <meta charset="UTF-8">
-  <meta name="description" content="Desarrollo web para la venta de productos para tejidos">
-  <meta name="author" content="María Fernanda Godinez">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-<title>La-tavola-di-casa</title>
 
-<!--=============== ENLACES PARA TIPO DE LETRA  ===============-->
+    <!-- META DATOS -->
+
+    <meta charset="UTF-8">
+    <meta name="description" content="Desarrollo web de La-tavola-di-casa, restaurante de comida italiana.">
+    <meta name="author" content="María Fernanda Godinez">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La-tavola-di-casa</title>
+
+    <!--=============== ENLACES PARA TIPO DE LETRA ===============-->
 
 
-<!--=============== ENLACES PARA ESTILOS  ===============-->
-<Link rel="stylesheet" href="css/style.css">
+    <!--=============== ENLACES PARA EL ESTILO DE LOS ICONOS ===============-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!--=============== ENLACES PARA ESTILOS ===============-->
+
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
-<!--=============== INICIO DEL BODY ===============-->
-<!-- ENCABEZADO Y BARRA DDE NAVEGACION-->
-  <header class="site-header" id="inicio-La-tavola-di-casa">
-   <!-- Aqui va el logo de la empresa -->
-<div class="container header-La-tavola-di-casa">
-      <a href="#inicio" class="logo-La-tavola-di-casa">
-        <img src="img/logo.jpeg" alt="Logo de La-tavola-di-casa">
-      </a>
 
-<!-- Aquí van las opciones de navegación -->
-    <nav class="main-nav" aria-label="Navegación principal">
-      <a class="main-nav__link" href="#inicio">Inicio</a>
-      <a class="main-nav__link" href="comida">comida</a>
-      <a class="main-nav__link" href="#contacto">Contacto</a>
+
+<body>
+
+    <!--===================== ENCABEZADO Y BARRA DE NAVEGACIÓN =====================-->
+
+    <header class="site-header" id="inicio-La-tavola-di-casa">
+
+        <!-- Aquí va el logo del restaurante -->
+
+        <div class="container header-La-tavola-di-casa">
+
+            <a href="#inicio" class="logo-La-tavola-di-casa">
+                <img src="img/logo.jpeg" alt="Logo de La-tavola-di-casa">
+            </a>
+
+
+            <!-- Aquí van las opciones de navegación -->
+
+            <nav class="main-nav" aria-label="Navegación principal">
+
+                <a class="main-nav__link" href="#inicio">Inicio</a>
+
+                <a class="main-nav__link" href="#menu">Menú</a>
+
+                <a class="main-nav__link" href="#contacto">Contacto</a>
+
+            </nav>
+
+
+            <!-- MODAL para pantallas pequeñas -->
+
+            <button class="menu-toggle" type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span class="menu-toggle__line"></span>
+
+                <span class="menu-toggle__line"></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENÚ DESPLEGABLE MÓVIL -->
+
+    <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#menu">Menú</a>
+
+        <a href="#contacto">Contacto</a>
+
     </nav>
 
 
-    <!-- MODAL para pantallas pequeñas -->
-    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
-      <span class="menu-toggle__line"></span>
-      <span class="menu-toggle__line"></span>
-    </button>
-</div>
-</header>
+    <!--===================== SECCIÓN PRINCIPAL =====================-->
+
+    <!-- HERO (PRESENTACIÓN DE MI EMPRESA) -->
+
+    <main>
+
+        <section class="intro" aria-labelledby="intro-title" id="inicio">
+
+            <h1 class="intro-title" id="intro-title">
+
+                El sabor de<br>
+
+                <span>Italia en casa</span>
+
+            </h1>
+
+            <p class="intro-description">
+
+                Una experiencia donde cada platillo tiene el auténtico sabor de la tradición italiana.
+
+            </p>
+
+        </section>
 
 
-<!-- Menú desplegable móvil. para el modal. -->
-  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
-    <a href="#inicio">Inicio</a>
-    <a href="comida">comida</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+        <!--===================== SECCIÓN DE GALERÍA =====================-->
 
-  
-<body>
+        <!-- AQUÍ VAN LAS DOS IMÁGENES Y EL VIDEO EN MEDIO -->
 
+
+        <!-- IMAGEN 1 -->
+
+        <section class="gallery" id="galeria" aria-label="Galería principal">
+
+            <article class="media-card">
+
+                <img
+                    class="media-card__media media-card__image"
+                    src="img/hero2.jpg"
+                    alt="Platillos tradicionales de comida italiana"
+                    loading="lazy">
+
+
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+
+                <div class="media-card__content">
+
+                    <p class="media-card__number">Nuestra especialidad</p>
+
+                    <h2 class="media-card__title">
+
+                        Un mundo<br>de sabores
+
+                    </h2>
+
+                    <a class="media-card__link" href="#menu">
+
+                        Descubrir menú <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- VIDEO -->
+
+            <article class="media-card media-cardvideo" data-video-card>
+
+                <video
+                    class="media-card__media media-card-video"
+                    data-hover-video
+                    muted
+                    loop
+                    playsinline
+                    autoplay
+                    preload="auto"
+                    aria-label="Video de presentación de La-tavola-di-casa">
+
+                    <source src="img/hero1.mp4" type="video/mp4">
+
+                    Tu navegador no puede reproducir este video.
+
+                </video>
+
+
+                <!-- Capa oscura para leer el texto -->
+
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+
+                <!-- Texto sobre el video -->
+
+                <div class="media-card__content">
+
+                    <p class="media-card__number">Nuestra esencia</p>
+
+                    <h2 class="media-card__title">
+
+                        Un rincón<br>de Italia
+
+                    </h2>
+
+                    <a class="media-card__link" href="#contacto">
+
+                        Conócenos <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Botón para reproducir y pausar -->
+
+                <button
+                    class="video-toggle"
+                    type="button"
+                    data-video-toggle
+                    aria-label="Pausar video"
+                    aria-pressed="true">
+
+                    <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">Ⅱ</span>
+
+                    <span class="video-toggle__text" data-toggle-text>
+
+                        Pausar video
+
+                    </span>
+
+                </button>
+
+            </article>
+
+
+            <!-- IMAGEN 2 -->
+
+            <article class="media-card">
+
+                <img
+                    class="media-card__media media-card__image"
+                    src="img/hero3.jpg"
+                    alt="Ambiente del restaurante italiano La-tavola-di-casa"
+                    loading="lazy">
+
+
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+
+                <div class="media-card__content">
+
+                    <p class="media-card__number">Una experiencia única</p>
+
+                    <h2 class="media-card__title">
+
+                        Más que<br>un restaurante
+
+                    </h2>
+
+                    <a class="media-card__link" href="#contacto">
+
+                        Ver más <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!--===================== SECCIÓN MENÚ =====================-->
+
+        <section id="menu" class="menu-section">
+
+            <h2>Nuestro menú</h2>
+
+            <p>
+
+                Descubre nuestros sabores y disfruta de la tradición italiana.
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!--===================== SECCIÓN DE FOOTER =====================-->
+
+    <footer class="footer-saraijewels" id="contacto">
+
+        <div class="container footer-grid">
+
+            <!-- LOGO -->
+
+            <div class="footer-logo">
+
+                <img src="img/logo.jpeg" alt="Logo de La-tavola-di-casa" width="50" height="50">
+
+            </div>
+
+
+            <!-- ENLACES -->
+
+            <div class="footer-links">
+
+
+                <div class="footer-col">
+
+                    <h4>PRODUCTOS</h4>
+
+                    <ul>
+
+                        <li><a href="#menu">Menú</a></li>
+
+                        <li><a href="#menu">Especialidades</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-col">
+
+                    <h4>SUCURSALES</h4>
+
+                    <ul>
+
+                        <li><a href="#contacto">Nuestra ubicación</a></li>
+
+                        <li><a href="#contacto">Contáctanos</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-col">
+
+                    <h4>INFORMACIÓN</h4>
+
+                    <ul>
+
+                        <li><a href="#inicio">Nosotros</a></li>
+
+                        <li><a href="#menu">Nuestro menú</a></li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- REDES SOCIALES -->
+
+        <div class="footer-social">
+
+            <div class="container social-icons">
+
+
+                <a href="#" aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="#" aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <a href="#" aria-label="YouTube">
+
+                    <i class="fa-brands fa-youtube"></i>
+
+                </a>
+
+
+                <a href="#" aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="https://x.com/?lang=es" aria-label="X (Twitter)">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+
+                <!-- DERECHOS DE AUTOR -->
+
+                <div class="footer-bottom">
+
+                    <div class="container">
+
+                        &copy; <span id="anio"></span> La-tavola-di-casa. Todos los derechos reservados.
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ENLACE PARA EL ESTILO DE LOS ICONOS -->
+
+    <script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+
+
+    <!-- ENLACE EXTERNO DE JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
 
 
 </body>
