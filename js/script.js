@@ -187,3 +187,63 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+
+
+// Menu de comida La tavola di casa//
+const menuLatavoladicasa = [
+    {
+      id: 1,
+      nombre: "Spaghetti a la Boloñesa",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/1.jpeg",
+      descripcion: "Spaghetti con salsa boloñesa preparada con carne molida, tomate y especias italianas.",
+      precio: 145
+    },
+    {
+      id: 2,
+      nombre: "Fettuccine Alfredo",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/2.jpeg",
+      descripcion: "Pasta fettuccine bañada en cremosa salsa Alfredo con queso parmesano.",
+      precio: 155
+    },
+    {
+      id: 3,
+      nombre: "Penne al Pesto",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/3.jpeg",
+      descripcion: "Penne acompañado de salsa pesto de albahaca, aceite de oliva y queso parmesano.",
+      precio: 150
+    },
+    {
+      id: 4,
+      nombre: "Lasagna Tradicional",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/4.jpeg",
+      descripcion: "Capas de pasta rellenas de carne molida, salsa de tomate, bechamel y queso gratinado.",
+      precio: 175
+    },
+    {
+      id: 5,
+      nombre: "Spaghetti Carbonara",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/5.jpeg",
+      descripcion: "Spaghetti con cremosa salsa de queso parmesano, huevo y tocino crujiente.",
+      precio: 165
+    },
+    {
+      id: 6,
+      nombre: "Ravioles de Queso",
+      categoria: "pastas",
+      etiqueta: "Pastas",
+      image: "img/6.jpeg",
+      descripcion: "Ravioles rellenos de queso ricotta acompañados de salsa de tomate italiana.",
+      precio: 180
+    }
+];
