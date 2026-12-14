@@ -1,3 +1,12 @@
+
+/* =====================================================*/
+/* María Fernanda Godinez*/
+/* 4 de diciembre 2026*/
+/* =====================================================*/
+/* CONFIGURACION DE ESTILO CSS PARA La tavola di casa*/
+/* =====================================================*/
+
+
 /* =====================================================*/
 /* María Fernanda Godinez*/
 /* 4 de diciembre 2026*/
@@ -17,48 +26,71 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Paleta de colores de La tavola di casa */
-
 :root {
+    /* PALETA DE COLORES LA TAVOLA DI CASA */
+
     --crema-italiano: #F5F0E3;
     --terracota: #794832;
     --olivo: #737B52;
     --beige-tostado: #D9B99A;
     --rojo-tomate: #A94F3D;
 
+    /* VARIABLES GENERALES */
+
+    --page-gutter: 24px;
     --color-background: var(--crema-italiano);
     --color-muted: var(--olivo);
-    --color-panel: var(--terracota);
-    --page-gutter: 20px;
+    --color-panel: var(--beige-tostado);
+
+    --chocolate: var(--terracota);
+    --gold: var(--rojo-tomate);
+    --pink: var(--beige-tostado);
+    --light-pink: var(--crema-italiano);
+    --soft-pink: var(--crema-italiano);
+    --cream: var(--crema-italiano);
+    --white: #FFFFFF;
+    --black: #33251F;
+    --beige: var(--beige-tostado);
+    --muted: var(--olivo);
 }
 
-/* ESTILO PAGINA PRINCIPAL */
+/* =========================================================
+   ESTILO GENERAL
+   ========================================================= */
 
 body {
     margin: 0;
     font-family: "Schibsted Grotesk", sans-serif;
-    color: var(--olivo);
+    color: var(--terracota);
     background: var(--crema-italiano);
     overflow-x: hidden;
 }
 
-/* ENCABEZADO Y MENU DE NAVEGACION */
+.container {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+/* =========================================================
+   ENCABEZADO Y MENU DE NAVEGACION
+   ========================================================= */
 
 .site-header {
     width: 100%;
-    min-height: 84px;
+    min-height: 100px;
     padding: 10px 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     position: relative;
     z-index: 20;
-    background: var(--color-background);
-}
-
-.container {
-    width: min(1100px, calc(100% - 2rem));
-    margin: 0 auto;
+    background: var(--crema-italiano);
+    border-bottom: 1px solid rgba(121, 72, 50, 0.12);
 }
 
 .header-La-tavola-di-casa {
@@ -68,7 +100,7 @@ body {
     gap: 1.5rem;
 }
 
-/* LOGO-IMAGEN */
+/* LOGO */
 
 .logo-La-tavola-di-casa {
     display: inline-flex;
@@ -77,22 +109,24 @@ body {
 }
 
 .logo-La-tavola-di-casa img {
-    height: 150px;
+    height: 100px;
     width: auto;
-    max-width: 200px;
+    max-width: 300px;
     object-fit: contain;
 }
+
+/* NAVEGACION */
 
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 2rem;
 }
 
 .main-nav__link {
-    color: var(--rojo-tomate);
+    color: var(--terracota);
     font-size: 10px;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
     text-decoration: none;
@@ -101,53 +135,60 @@ body {
 
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
-    color: var(--terracota);
+    color: var(--rojo-tomate);
 }
 
-/* CONFIGURACION CARRO DE COMPRAS */
+/* CONTENEDOR DEL CARRITO Y MENU MOVIL */
+
+.header-carry {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* CARRITO */
 
 .cart-trigger {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.55rem 1rem;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 248, 225, 0.35);
-  background: var(--terracota);
-  color: var(--crema-italiano);
-  font-weight: 700;
-  font-size: 0.85rem;
-  cursor: pointer;
-  transition: transform 200ms ease, background-color 200ms ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--terracota);
+    background: var(--terracota);
+    color: var(--crema-italiano);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: transform 200ms ease, background-color 200ms ease;
 }
-
 
 .cart-trigger:hover {
-  transform: translateY(-1px);
-  background: #FFC591;
+    transform: translateY(-2px);
+    background: var(--rojo-tomate);
+    border-color: var(--rojo-tomate);
+    color: var(--crema-italiano);
 }
-
 
 .cart-trigger__count {
-  min-width: 22px;
-  height: 22px;
-  padding: 0 6px;
-  border-radius: 999px;
-  background: var(--rojo-tomate);
-  color: var(--cream);
-  font-size: 0.75rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--beige-tostado);
+    color: var(--terracota);
+    font-size: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
-
-/* BOTON: SE MUESTRA SOLO EN MOVIL */
+/* BOTON HAMBURGUESA */
 
 .menu-toggle {
     width: 42px;
     height: 42px;
-    border: 1px solid var(--rojo-tomate);
+    border: 1px solid var(--terracota);
     border-radius: 50%;
     background: transparent;
     display: none;
@@ -173,18 +214,22 @@ body {
     transform: translateY(-3px) rotate(-45deg);
 }
 
+/* MENU MOVIL */
+
 .mobile-nav {
     position: absolute;
-    top: 84px;
+    top: 100px;
     right: var(--page-gutter);
     z-index: 30;
     min-width: 180px;
     padding: 18px;
     background: var(--crema-italiano);
     border: 1px solid var(--beige-tostado);
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
     gap: 18px;
+    box-shadow: 0 10px 25px rgba(121, 72, 50, 0.12);
 }
 
 .mobile-nav[hidden] {
@@ -194,30 +239,24 @@ body {
 .mobile-nav a {
     color: var(--terracota);
     font-size: 11px;
+    font-weight: 600;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     text-decoration: none;
 }
 
-/* RESPONSIVE DEL MENU */
-
-@media (max-width: 768px) {
-    .main-nav {
-        display: none;
-    }
-
-    .menu-toggle {
-        display: flex;
-    }
+.mobile-nav a:hover {
+    color: var(--rojo-tomate);
 }
 
-/*============= SECCION PRINCIPAL ===========*/
-
-/* MAIN INTRO (PRESENTACION DE MI EMPRESA) */
+/* =========================================================
+   SECCION PRINCIPAL / PRESENTACION DE NOSOTROS
+   ========================================================= */
 
 .intro {
-    padding: clamp(48px, 8vh, 90px) var(--page-gutter) 38px;
+    padding: clamp(60px, 8vh, 100px) var(--page-gutter) 55px;
     text-align: center;
+    background: var(--crema-italiano);
 }
 
 .intro-eyebrow,
@@ -230,7 +269,7 @@ body {
 }
 
 .intro-title {
-    font-size: clamp(28px, 6vw, 78px);
+    font-size: clamp(38px, 6vw, 78px);
     font-weight: 800;
     line-height: 0.98;
     letter-spacing: -3px;
@@ -242,14 +281,16 @@ body {
 }
 
 .intro-description {
-    max-width: 520px;
-    margin: 20px auto 0;
+    max-width: 600px;
+    margin: 22px auto 0;
     color: var(--olivo);
     font-size: 18px;
     line-height: 1.8;
 }
 
-/*================= CONFIGURACION DEL VIDEO Y LAS IMAGENES ====================*/
+/* =========================================================
+   GALERIA PRINCIPAL
+   ========================================================= */
 
 .gallery video,
 .gallery img {
@@ -268,7 +309,7 @@ body {
     align-items: stretch;
 }
 
-/* CADA TARJETA FUNCIONA COMO UNA VENTANA VISUAL */
+/* TARJETAS */
 
 .media-card {
     min-width: 0;
@@ -276,10 +317,8 @@ body {
     position: relative;
     overflow: hidden;
     isolation: isolate;
-    background: var(--color-panel);
+    background: var(--terracota);
 }
-
-/* IMAGEN O VIDEO OCUPAN TODO EL ESPACIO DE LA TARJETA */
 
 .media-card__media {
     width: 100%;
@@ -296,7 +335,7 @@ body {
         transform 1000ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-/* CAPA OSCURA ENCIMA DE LA FOTOGRAFIA */
+/* CAPA OSCURA */
 
 .media-card__shade {
     position: absolute;
@@ -313,7 +352,7 @@ body {
     transition: opacity 600ms ease;
 }
 
-/* TEXTO Y ENLACES SOBRE LA CAPA OSCURA */
+/* TEXTO DE LAS TARJETAS */
 
 .media-card__content {
     position: absolute;
@@ -333,7 +372,7 @@ body {
 }
 
 .media-card__title {
-    color: #ffffff;
+    color: var(--white);
     font-size: clamp(21px, 2.2vw, 35px);
     font-weight: 800;
     line-height: 1.05;
@@ -348,7 +387,7 @@ body {
     align-items: center;
     gap: 16px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.65);
-    color: #ffffff;
+    color: var(--white);
     font-size: 9px;
     font-weight: 600;
     letter-spacing: 1.8px;
@@ -368,7 +407,7 @@ body {
     line-height: 0.8;
 }
 
-/* EFECTO HOVER: RECUPERAR COLOR Y ACERCAR LA IMAGEN */
+/* EFECTO HOVER */
 
 .media-card:hover .media-card__media,
 .media-card:focus-within .media-card__media,
@@ -388,7 +427,9 @@ body {
     transform: translateY(-5px);
 }
 
-/* BOTON DE REPRODUCCION DEL VIDEO */
+/* =========================================================
+   BOTON DE VIDEO
+   ========================================================= */
 
 .video-toggle {
     position: absolute;
@@ -400,7 +441,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 30px;
     background: rgba(0, 0, 0, 0.35);
-    color: #ffffff;
+    color: var(--white);
     display: none;
     align-items: center;
     gap: 9px;
@@ -425,32 +466,30 @@ body {
     text-transform: uppercase;
 }
 
-/* EN EQUIPOS QUE NO TIENEN HOVER, EL BOTON SE MUESTRA SIEMPRE */
-
 @media (hover: none), (pointer: coarse) {
     .video-toggle {
         display: inline-flex;
     }
 }
 
-/* TAMBIEN SE MUESTRA AL NAVEGAR CON TECLADO */
-
 .media-card:focus-within .video-toggle {
     display: inline-flex;
 }
 
-/*===================== SECCION MENU =====================*/
+/* =========================================================
+   SECCION MENU
+   ========================================================= */
 
 .menu-section {
-    padding: 70px 20px;
+    padding: 70px 20px 35px;
     text-align: center;
     background: var(--crema-italiano);
 }
 
 .menu-section h2 {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     color: var(--terracota);
-    font-size: clamp(28px, 4vw, 42px);
+    font-size: clamp(30px, 4vw, 46px);
     font-weight: 800;
 }
 
@@ -462,52 +501,204 @@ body {
     line-height: 1.8;
 }
 
-/*===================== BARRA DE CATEGORIAS =====================*/
+/* =========================================================
+   CATEGORIAS DEL MENU
+   ========================================================= */
 
 .category-bar {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 20px auto 40px;
+    padding: 14px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0.75rem;
     flex-wrap: wrap;
-    padding: 0.75rem;
-    margin-bottom: 2.5rem;
-    background: var(--crema-italiano);
-    border: 1px solid rgba(121, 72, 50, 0.15);
-    border-radius: 999px;
+    background: var(--beige-tostado);
+    border: 1px solid rgba(121, 72, 50, 0.2);
+    border-radius: 18px;
     box-shadow: 0 10px 28px rgba(121, 72, 50, 0.08);
 }
+
+/* BOTONES DE CATEGORIAS SIEMPRE VISIBLES */
 
 .category-pill {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 0.45rem;
-    padding: 0.65rem 1.25rem;
-    border: none;
+    padding: 0.75rem 1.35rem;
+    border: 1.5px solid var(--terracota);
     border-radius: 999px;
-    background: transparent;
-    color: var(--terracota);
+    background: var(--crema-italiano);
+    color: var(--terracota) !important;
     font-family: inherit;
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 700;
+    opacity: 1 !important;
+    visibility: visible !important;
     cursor: pointer;
-    transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+    transition:
+        background-color 200ms ease,
+        color 200ms ease,
+        transform 200ms ease;
+}
+
+.category-pill i {
+    color: inherit;
 }
 
 .category-pill:hover {
-    background: var(--beige-tostado);
+    background: var(--olivo);
+    color: var(--crema-italiano) !important;
+    border-color: var(--olivo);
+    transform: translateY(-2px);
 }
 
 .category-pill.is-active {
     background: var(--terracota);
+    color: var(--crema-italiano) !important;
+    border-color: var(--terracota);
+}
+
+/* =========================================================
+   CUADRICULA DE PRODUCTOS
+   ========================================================= */
+
+.La-tavola-di-casa-grid {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 0 auto 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+/* TARJETAS DE PRODUCTOS */
+
+.product-card {
+    background: var(--crema-italiano);
+    border: 1px solid rgba(121, 72, 50, 0.2);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 20px rgba(121, 72, 50, 0.08);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(121, 72, 50, 0.15);
+}
+
+/* IMAGEN DEL PRODUCTO */
+
+.product-card__img-wrap {
+    position: relative;
+    width: 100%;
+    height: 190px;
+    background: var(--beige-tostado);
+    overflow: hidden;
+}
+
+.product-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease;
+}
+
+.product-card:hover .product-card__img {
+    transform: scale(1.04);
+}
+
+/* ETIQUETA */
+
+.product-card__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--rojo-tomate);
+    color: var(--crema-italiano);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+}
+
+/* INFORMACION DEL PRODUCTO */
+
+.product-card__body {
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.5rem;
+}
+
+.product-card__title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--terracota);
+}
+
+.product-card__desc {
+    font-size: 0.85rem;
+    color: var(--olivo);
+    line-height: 1.45;
+    flex: 1;
+}
+
+/* PRECIO Y BOTON */
+
+.product-card__footer {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--beige-tostado);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.product-card__price {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--terracota);
+}
+
+.btn-add-cart {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.55rem 1rem;
+    border: none;
+    border-radius: 999px;
+    background: var(--terracota);
+    color: var(--crema-italiano);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease;
+}
+
+.btn-add-cart:hover {
+    background: var(--rojo-tomate);
     color: var(--crema-italiano);
 }
 
-/*===================== PROMOCIONES, OFERTAS, NOTICIAS =====================*/
+/* =========================================================
+   PROMOCIONES Y NEWSLETTER
+   ========================================================= */
 
 .newsletter {
     padding: 2rem 0;
-    background: linear-gradient(90deg, var(--crema-italiano) 0%, var(--beige-tostado) 100%);
+    background: linear-gradient(
+        90deg,
+        var(--crema-italiano) 0%,
+        var(--beige-tostado) 100%
+    );
     color: var(--terracota);
 }
 
@@ -519,27 +710,46 @@ body {
     gap: 1rem;
 }
 
+.newsletter h2 {
+    margin-bottom: 5px;
+    color: var(--terracota);
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.newsletter p {
+    color: var(--terracota);
+    font-size: 0.95rem;
+}
+
 .subscribe-form {
     display: flex;
     gap: 0.5rem;
 }
 
 .subscribe-form input {
-    padding: 0.6rem 0.8rem;
+    min-width: 195px;
+    padding: 0.75rem 0.9rem;
     border-radius: 8px;
     border: 1px solid var(--beige-tostado);
     background: var(--crema-italiano);
-    color: var(--olivo);
+    color: var(--terracota);
     outline: none;
 }
 
 .subscribe-form input:focus {
-    border-color: var(--rojo-tomate);
+    border-color: var(--terracota);
+}
+
+.subscribe-form input::placeholder {
+    color: var(--olivo);
 }
 
 .form-message {
+    width: 100%;
     margin-top: 0.6rem;
-    color: var(--olivo);
+    color: var(--terracota);
+    font-size: 0.9rem;
 }
 
 .btn-promo {
@@ -550,204 +760,260 @@ body {
     display: inline-block;
     padding: 0.75rem 1.5rem;
     font-size: 0.875rem;
-    font-weight: 600;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 200ms ease, transform 200ms ease;
 }
 
 .btn-promo:hover {
     background: var(--terracota);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   FONDO DEL CARRITO
+   ========================================================= */
+
+.cart-La-tavola-di-casa {
+    position: fixed;
+    inset: 0;
+    background: rgba(46, 26, 16, 0.55);
+    z-index: 40;
+}
+
+/* PANEL LATERAL */
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(100%, 380px);
+    height: 100vh;
+    background: var(--crema-italiano);
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 300ms ease;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+.cart-drawer.is-open {
+    transform: translateX(0);
+}
+
+/* ENCABEZADO DEL CARRITO */
+
+.cart-La-tavola-di-casa-header {
+    padding: 1.25rem 1.5rem;
+    background: var(--terracota);
     color: var(--crema-italiano);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cart-La-tavola-di-casa-header h3 {
+    color: var(--crema-italiano);
+    font-size: 1.2rem;
+}
+
+.cart-close {
+    background: transparent;
+    border: none;
+    color: var(--crema-italiano);
+    font-size: 1.25rem;
     cursor: pointer;
 }
 
-
-/*===================== CARRO DE COMPRAS =====================*/
-
-.cart-La-tavola-di-casa {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 22, 38, 0.55);
-  z-index: 40;
-}
-
-
-.cart-drawer {
-  position: fixed;
-  top: 0;
-  right: 0;
-  width: min(100%, 380px);
-  height: 100vh;
-  background: #ffffff;
-  z-index: 50;
-  display: flex;
-  flex-direction: column;
-  transform: translateX(100%);
-  transition: transform 300ms ease;
-  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
-}
-
-
-.cart-drawer.is-open {
-  transform: translateX(0);
-}
-
-
-.cart-La-tavola-di-casa-header {
-  padding: 1.25rem 1.5rem;
-  background: var(--azul);
-  color: var(--cream);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-
-.cart-close {
-  background: transparent;
-  border: none;
-  color: var(--cream);
-  font-size: 1.25rem;
-  cursor: pointer;
-}
-
+/* CUERPO DEL CARRITO */
 
 .cart-La-tavola-di-casa-body {
-  flex: 1;
-  overflow-y: auto;
-  padding: 1.25rem 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
-
 
 .cart-empty {
-  text-align: center;
-  color: #6b7280;
-  margin-top: 2rem;
-  font-size: 0.92rem;
+    text-align: center;
+    color: var(--olivo);
+    margin-top: 2rem;
+    font-size: 0.92rem;
 }
 
+/* PRODUCTOS DEL CARRITO */
 
 .cart-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(0, 55, 96, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgba(121, 72, 50, 0.15);
 }
 
+.cart-item__info {
+    flex: 1;
+}
 
 .cart-item__info h4 {
-  font-size: 0.95rem;
-  color: var(--azul);
+    font-size: 0.95rem;
+    color: var(--terracota);
 }
-
 
 .cart-item__info p {
-  font-size: 0.82rem;
-  color: #6b7280;
+    font-size: 0.82rem;
+    color: var(--olivo);
 }
-
 
 .cart-item__controls {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
 }
 
+.cart-item__thumb {
+    width: 54px;
+    height: 54px;
+    border-radius: 10px;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: var(--beige-tostado);
+}
+
+/* BOTONES DE CANTIDAD */
 
 .qty-btn {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: 1px solid rgba(0, 55, 96, 0.25);
-  background: var(--cream);
-  color: var(--azul);
-  font-weight: 700;
-  cursor: pointer;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid var(--beige-tostado);
+    background: var(--crema-italiano);
+    color: var(--terracota);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 200ms ease;
 }
 
+.qty-btn:hover {
+    background: var(--beige-tostado);
+}
+
+/* PIE DEL CARRITO */
 
 .cart-La-tavola-di-casa-footer {
-  padding: 1.25rem 1.5rem;
-  border-top: 1px solid rgba(0, 55, 96, 0.12);
-  background: var(--cream);
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--beige-tostado);
+    background: var(--crema-italiano);
 }
-
 
 .cart-total-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 1.05rem;
-  margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    color: var(--terracota);
 }
-
 
 .cart-footer-actions {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 0.65rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0.65rem;
 }
 
+/* BOTONES DEL CARRITO */
 
 .btn-primary,
 .btn-secondary {
-  padding: 0.75rem 1rem;
-  border-radius: 999px;
-  font-family: inherit;
-  font-weight: 700;
-  font-size: 0.88rem;
-  cursor: pointer;
-  border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    border: none;
+    transition: background 200ms ease, color 200ms ease;
 }
-
 
 .btn-primary {
-  background: var(--azul);
-  color: var(--cream);
-}
-
-
-.btn-secondary {
-  background: #ffffff;
-  color: var(--azul);
-  border: 1px solid rgba(0, 55, 96, 0.25);
-}
-
-
-
-
-/*===================== FOOTER =====================*/
-
-.footer-La-tavola-di-casa {
     background: var(--terracota);
     color: var(--crema-italiano);
-    padding: 2rem 0 1rem;
+}
+
+.btn-primary:hover {
+    background: var(--rojo-tomate);
+}
+
+.btn-secondary {
+    background: var(--crema-italiano);
+    color: var(--terracota);
+    border: 1px solid var(--beige-tostado);
+}
+
+.btn-secondary:hover {
+    background: var(--beige-tostado);
+}
+
+/* BOTON ELIMINAR */
+
+.cart-remove-btn {
+    background: transparent;
+    border: none;
+    color: var(--rojo-tomate);
+    cursor: pointer;
+    padding: 0.35rem;
+    border-radius: 6px;
+    transition: background 200ms ease;
+}
+
+.cart-remove-btn:hover {
+    background: rgba(169, 79, 61, 0.1);
+}
+
+/* =========================================================
+   FOOTER - LA TAVOLA DI CASA
+   ========================================================= */
+
+.footer-saraijewels {
+    background: var(--terracota);
+    color: var(--crema-italiano);
+    padding: 2rem 0 0;
     margin-top: 4rem;
     font-family: "Schibsted Grotesk", sans-serif;
 }
+
+/* DISTRIBUCION DEL FOOTER */
 
 .footer-grid {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     padding: 3rem 0 2rem;
     gap: 2rem;
-    border-bottom: 1px solid rgba(217, 185, 154, 0.3);
+    border-bottom: 1px solid rgba(217, 185, 154, 0.35);
 }
 
 /* LOGO DEL FOOTER */
 
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .footer-logo img {
-    max-width: 250px;
+    width: 300px;
+    max-width: 100%;
     height: auto;
     object-fit: contain;
 }
 
-/* ENLACES DEL FOOTER */
+/* COLUMNAS DEL FOOTER */
 
 .footer-links {
     display: flex;
@@ -777,6 +1043,7 @@ body {
 .footer-col a {
     color: var(--crema-italiano);
     text-decoration: none;
+    font-size: 0.9rem;
     transition: color 0.2s;
 }
 
@@ -799,21 +1066,23 @@ body {
 }
 
 .social-icons a {
-    color: var(--crema-italiano);
+    color: var(--terracota);
+    background: var(--crema-italiano);
     border: 1.5px solid var(--beige-tostado);
-    width: 36px;
-    height: 36px;
+    width: 40px;
+    height: 40px;
     border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
+    text-decoration: none;
     transition: all 0.25s ease;
 }
 
 .social-icons a:hover {
-    border-color: var(--beige-tostado);
-    color: var(--beige-tostado);
-    background: rgba(217, 185, 154, 0.15);
+    border-color: var(--rojo-tomate);
+    color: var(--crema-italiano);
+    background: var(--rojo-tomate);
     transform: scale(1.05);
 }
 
@@ -821,7 +1090,7 @@ body {
 
 .footer-bottom {
     width: 100%;
-    border-top: 1px solid rgba(217, 185, 154, 0.3);
+    border-top: 1px solid rgba(217, 185, 154, 0.35);
     text-align: center;
     padding: 1rem 0;
     margin-top: 1rem;
@@ -830,26 +1099,88 @@ body {
     background: var(--terracota);
 }
 
-/*===================== RESPONSIVE =====================*/
+/* =========================================================
+   RESPONSIVE - TABLETS Y CELULARES
+   ========================================================= */
 
 @media (max-width: 768px) {
 
+    :root {
+        --page-gutter: 16px;
+    }
+
+    .site-header {
+        padding: 10px 16px;
+    }
+
+    .logo-La-tavola-di-casa img {
+        height: 75px;
+        max-width: 190px;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .mobile-nav {
+        top: 90px;
+    }
+
     .gallery {
         grid-template-columns: 1fr;
+        padding: 0 var(--page-gutter);
     }
 
     .media-card {
-        height: 480px;
+        height: 440px;
+    }
+
+    .intro {
+        padding-top: 50px;
     }
 
     .intro-title {
-        letter-spacing: -1px;
+        letter-spacing: -1.5px;
+    }
+
+    .intro-description {
+        font-size: 15px;
+    }
+
+    .category-bar {
+        border-radius: 18px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 12px;
+    }
+
+    .category-pill {
+        font-size: 0.8rem;
+        padding: 0.6rem 0.9rem;
+    }
+
+    .newsletter-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        justify-content: center;
     }
 
     .footer-grid {
         flex-direction: column;
         text-align: center;
         align-items: center;
+    }
+
+    .footer-logo img {
+        width: 240px;
     }
 
     .footer-links {
@@ -863,6 +1194,112 @@ body {
     }
 
     .footer-col h4 {
-        margin-bottom: 0.3rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .La-tavola-di-casa-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .product-card__img-wrap {
+        height: 170px;
+    }
+
+    .product-card__body {
+        padding: 0.85rem;
+    }
+
+    .product-card__title {
+        font-size: 0.95rem;
+    }
+
+    .product-card__footer {
+        flex-wrap: wrap;
+    }
+
+    .btn-add-cart {
+        padding: 0.5rem 0.7rem;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE - CELULARES PEQUEÑOS
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .header-La-tavola-di-casa {
+        gap: 0.5rem;
+    }
+
+    .logo-La-tavola-di-casa img {
+        height: 62px;
+        max-width: 155px;
+    }
+
+    .cart-trigger {
+        padding: 0.5rem 0.7rem;
+        font-size: 0.75rem;
+    }
+
+    .cart-trigger__label {
+        display: none;
+    }
+
+    .intro-title {
+        font-size: 40px;
+    }
+
+    .intro-description {
+        font-size: 14px;
+    }
+
+    .media-card {
+        height: 380px;
+    }
+
+    .category-bar {
+        width: calc(100% - 2rem);
+        gap: 0.5rem;
+    }
+
+    .category-pill {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.75rem;
+    }
+
+    .La-tavola-di-casa-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card__img-wrap {
+        height: 230px;
+    }
+
+    .cart-drawer {
+        width: 100%;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+    }
+
+    .subscribe-form input,
+    .subscribe-form button {
+        width: 100%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-logo img {
+        width: 210px;
+    }
+
+    .social-icons {
+        gap: 0.7rem;
     }
 }
